@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="450" viewBox="0 0 390 450" fill="none">
+  <!-- TITAN WATCH FACE DESIGN CHALLENGE 2026
+       Concept: Kinetic Monolith — Always-On / Ambient Display Scaffold (Optional)
+       Canvas: 390 x 450 px
+       Rule of thumb for AOD: True black (#000000) background, minimal glowing strokes/numerals inside Zone A, low pixel density. -->
+
+  <g id="AOD_BG_True_Black">
+    <rect id="AOD_Base" x="0" y="0" width="390" height="450" fill="#000000" />
+  </g>
+
+  <g id="AOD_Time_Display_Primary">
+    <!-- Place simplified high-contrast or outline numerals for Hours & Minutes here -->
+  </g>
+
+  <g id="AOD_Complication_Minimal">
+    <!-- Optional: Keep only essential Day/Date (>=21 px) inside Zone A -->
+  </g>
+
+  <g id="GUIDES_HIDE_BEFORE_EXPORT" opacity="0.75">
+    <rect id="Guide_Canvas_Bounds_390x450" x="0.5" y="0.5" width="389" height="449" stroke="#3F3F46" stroke-dasharray="4 4" />
+    <rect id="Guide_Zone_A_Safe_Area_318x378" x="36" y="36" width="318" height="378" rx="28" stroke="#00D4FF" stroke-width="1.25" stroke-dasharray="6 3" />
+    <line id="Guide_Center_Vertical" x1="195" y1="0" x2="195" y2="450" stroke="#27272A" stroke-width="1" />
+    <line id="Guide_Center_Horizontal" x1="0" y1="225" x2="390" y2="225" stroke="#27272A" stroke-width="1" />
+  </g>
+</svg>

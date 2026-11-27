@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="450" viewBox="0 0 390 450" fill="none">
+  <!-- TITAN WATCH FACE DESIGN CHALLENGE 2026
+       Concept: Kinetic Monolith (Gen-Z Editorial Digital)
+       Canvas: 390 x 450 px (Official Rectangular Dimension - WF Design kit final.pdf, p. 5)
+       Note: Hide the "GUIDES_HIDE_BEFORE_EXPORT" group before exporting final 2x/3x PNGs. -->
+
+  <g id="BG_Base_Layer">
+    <rect id="Canvas_Base_60pct" x="0" y="0" width="390" height="450" fill="#09090B" />
+  </g>
+
+  <g id="Decor_Zone_B_Layer">
+    <!-- Place outer-perimeter decorative graphics only (e.g., ruler ticks, corner accents).
+         Do NOT place time, icons, or critical text in Zone B. -->
+  </g>
+
+  <g id="Time_Display_Primary">
+    <!-- Build oversized stacked Hours & Minutes inside this safe zone (e.g., Barlow Condensed, 110-136 px) -->
+  </g>
+
+  <g id="Complication_Battery">
+    <!-- Group Battery icon (>=25 px) + Battery text (>=21 px) together here -->
+  </g>
+
+  <g id="Complication_Date_Day">
+    <!-- Group Day / Date text (>=21 px) here -->
+  </g>
+
+  <g id="Complication_Heart_Rate">
+    <!-- Group Heart icon (>=25 px) + BPM value (>=21 px) together here -->
+  </g>
+
+  <g id="Complication_Steps">
+    <!-- Group Steps icon (>=25 px) + Step count (>=21 px) + progress bar together here -->
+  </g>
+
+  <g id="GUIDES_HIDE_BEFORE_EXPORT" opacity="0.85">
+    <!-- Outer 390x450 boundary & optional rounded bezel preview (visual reference only; kit does not mandate corner radius px) -->
+    <rect id="Guide_Canvas_Bounds_390x450" x="0.5" y="0.5" width="389" height="449" stroke="#3F3F46" stroke-dasharray="4 4" />
+    <rect id="Guide_Screen_Corner_Preview" x="1" y="1" width="388" height="448" rx="52" stroke="#52525B" stroke-width="1" stroke-dasharray="6 4" />
+
+    <!-- Zone B / Zone A boundary: 36 px conservative safe inset (318 x 378 px Zone A) -->
+    <rect id="Guide_Zone_A_Safe_Area_318x378" x="36" y="36" width="318" height="378" rx="28" stroke="#00D4FF" stroke-width="1.25" stroke-dasharray="6 3" />
+
+    <!-- Center axes -->
+    <line id="Guide_Center_Vertical" x1="195" y1="0" x2="195" y2="450" stroke="#27272A" stroke-width="1" />
+    <line id="Guide_Center_Horizontal" x1="0" y1="225" x2="390" y2="225" stroke="#27272A" stroke-width="1" />
+
+    <!-- Editorial grid guides inside Zone A -->
+    <line id="Guide_Col_Split" x1="232" y1="36" x2="232" y2="334" stroke="#00D4FF" stroke-opacity="0.35" stroke-dasharray="3 3" />
+    <line id="Guide_Top_Band_Bottom" x1="36" y1="86" x2="354" y2="86" stroke="#00D4FF" stroke-opacity="0.35" stroke-dasharray="3 3" />
+    <line id="Guide_Bottom_Band_Top" x1="36" y1="344" x2="354" y2="344" stroke="#00D4FF" stroke-opacity="0.35" stroke-dasharray="3 3" />
+
+    <!-- Wireframe slot footprints (guides only) -->
+    <rect id="Slot_Battery_Guide" x="36" y="36" width="120" height="42" stroke="#F4F4F5" stroke-opacity="0.3" stroke-dasharray="3 3" />
+    <rect id="Slot_Date_Guide" x="238" y="36" width="116" height="42" stroke="#F4F4F5" stroke-opacity="0.3" stroke-dasharray="3 3" />
+    <rect id="Slot_Time_Hours_Guide" x="36" y="96" width="188" height="112" stroke="#FF4D2D" stroke-opacity="0.55" stroke-dasharray="4 3" />
+    <rect id="Slot_Time_Minutes_Guide" x="36" y="216" width="188" height="112" stroke="#FF4D2D" stroke-opacity="0.55" stroke-dasharray="4 3" />
+    <rect id="Slot_HeartRate_Guide" x="238" y="140" width="116" height="140" stroke="#F4F4F5" stroke-opacity="0.3" stroke-dasharray="3 3" />
+    <rect id="Slot_Steps_Guide" x="36" y="348" width="318" height="66" stroke="#F4F4F5" stroke-opacity="0.3" stroke-dasharray="3 3" />
+  </g>
+</svg>
