@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="450" viewBox="0 0 390 450" fill="none">
+  <!-- Zone B Decorative Perimeter Asset (Outer 36 px ring only)
+       All strokes sit strictly inside 0..26 px from outer edges so Zone A (36..354, 36..414) stays 100% clear. -->
+
+  <!-- Top decorative telemetry ticks -->
+  <g id="ZoneB_Top_Ticks" stroke="#27272A" stroke-width="1.5" stroke-linecap="round">
+    <line x1="75" y1="14" x2="75" y2="22" />
+    <line x1="105" y1="16" x2="105" y2="22" />
+    <line x1="135" y1="14" x2="135" y2="22" />
+    <line x1="165" y1="16" x2="165" y2="22" />
+    <line x1="195" y1="12" x2="195" y2="23" stroke="#FF4D2D" stroke-width="2" />
+    <line x1="225" y1="16" x2="225" y2="22" />
+    <line x1="255" y1="14" x2="255" y2="22" />
+    <line x1="285" y1="16" x2="285" y2="22" />
+    <line x1="315" y1="14" x2="315" y2="22" />
+  </g>
+
+  <!-- Bottom decorative telemetry ticks -->
+  <g id="ZoneB_Bottom_Ticks" stroke="#27272A" stroke-width="1.5" stroke-linecap="round">
+    <line x1="75" y1="428" x2="75" y2="436" />
+    <line x1="105" y1="428" x2="105" y2="434" />
+    <line x1="135" y1="428" x2="135" y2="436" />
+    <line x1="165" y1="428" x2="165" y2="434" />
+    <line x1="195" y1="427" x2="195" y2="438" stroke="#52525B" stroke-width="2" />
+    <line x1="225" y1="428" x2="225" y2="434" />
+    <line x1="255" y1="428" x2="255" y2="436" />
+    <line x1="285" y1="428" x2="285" y2="434" />
+    <line x1="315" y1="428" x2="315" y2="436" />
+  </g>
+
+  <!-- Left & Right vertical ruler accents -->
+  <g id="ZoneB_Side_Rulers" stroke="#27272A" stroke-width="1.5" stroke-linecap="round">
+    <line x1="14" y1="105" x2="22" y2="105" />
+    <line x1="16" y1="145" x2="22" y2="145" />
+    <line x1="14" y1="185" x2="22" y2="185" />
+    <line x1="12" y1="225" x2="24" y2="225" stroke="#FF4D2D" stroke-width="2" />
+    <line x1="14" y1="265" x2="22" y2="265" />
+    <line x1="16" y1="305" x2="22" y2="305" />
+    <line x1="14" y1="345" x2="22" y2="345" />
+
+    <line x1="368" y1="105" x2="376" y2="105" />
+    <line x1="368" y1="145" x2="374" y2="145" />
+    <line x1="368" y1="185" x2="376" y2="185" />
+    <line x1="366" y1="225" x2="378" y2="225" stroke="#52525B" stroke-width="2" />
+    <line x1="368" y1="265" x2="376" y2="265" />
+    <line x1="368" y1="305" x2="374" y2="305" />
+    <line x1="368" y1="345" x2="376" y2="345" />
+  </g>
+
+  <!-- Subtle corner registration arcs -->
+  <g id="ZoneB_Corner_Brackets" stroke="#3F3F46" stroke-width="1.5" stroke-linecap="round">
+    <path d="M22 46 V32 C22 26.477 26.477 22 32 22 H46" />
+    <path d="M368 46 V32 C368 26.477 363.523 22 358 22 H344" />
+    <path d="M22 404 V418 C22 423.523 26.477 428 32 428 H46" />
+    <path d="M368 404 V418 C368 423.523 363.523 428 358 428 H344" />
+  </g>
+</svg>

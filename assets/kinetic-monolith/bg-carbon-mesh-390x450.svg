@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="450" viewBox="0 0 390 450" fill="none">
+  <!-- Background Texture Asset (60% Primary Carbon Pitch + subtle radial depth & micro-grid)
+       Rule check: Background texture only; no foreground time, icons, or text. -->
+  <defs>
+    <radialGradient id="obsidianGlow" cx="50%" cy="42%" r="65%" fx="50%" fy="42%">
+      <stop offset="0%" stop-color="#141419" />
+      <stop offset="65%" stop-color="#0B0B0E" />
+      <stop offset="100%" stop-color="#09090B" />
+    </radialGradient>
+    <pattern id="microGrid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.65" fill="#27272A" fill-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <rect width="390" height="450" fill="url(#obsidianGlow)" />
+  <rect width="390" height="450" fill="url(#microGrid)" />
+</svg>
